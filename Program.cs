@@ -91,3 +91,5 @@ namespace Geolocate
         }
     }
 }
+
+//dotnet run Program.cs
